@@ -209,6 +209,10 @@
   body {
     @apply font-sans antialiased bg-background text-foreground;
   }
+
+  ::selection {
+    background: hsl(var(--primary) / 0.22);
+  }
 }
 
 @layer utilities {
@@ -295,7 +299,56 @@
     inset: 0;
     background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='180' height='180' filter='url(%23n)' opacity='.22'/%3E%3C/svg%3E");
     mix-blend-mode: overlay;
-    opacity: 0.25;
+    opacity: 0.2;
     border-radius: inherit;
+  }
+
+  .app-bg {
+    position: relative;
+    isolation: isolate;
+  }
+
+  .app-bg::before {
+    content: "";
+    pointer-events: none;
+    position: absolute;
+    inset: -2px;
+    z-index: -1;
+    background:
+      radial-gradient(900px 500px at 10% 10%, hsl(var(--primary) / 0.16), transparent 60%),
+      radial-gradient(900px 520px at 90% 0%, hsl(var(--secondary) / 0.14), transparent 55%),
+      radial-gradient(900px 520px at 85% 85%, hsl(var(--accent) / 0.22), transparent 60%);
+    filter: blur(10px);
+    opacity: 0.9;
+  }
+
+  .app-bg::after {
+    content: "";
+    pointer-events: none;
+    position: absolute;
+    inset: 0;
+    z-index: -1;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='220'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.7' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='220' height='220' filter='url(%23n)' opacity='.14'/%3E%3C/svg%3E");
+    mix-blend-mode: overlay;
+    opacity: 0.22;
+  }
+
+  @media (prefers-reduced-motion: no-preference) {
+    .app-bg::before {
+      animation: appFloat 12s ease-in-out infinite;
+      transform-origin: center;
+    }
+
+    @keyframes appFloat {
+      0% {
+        transform: translate3d(0px, 0px, 0px) scale(1);
+      }
+      50% {
+        transform: translate3d(0px, -10px, 0px) scale(1.02);
+      }
+      100% {
+        transform: translate3d(0px, 0px, 0px) scale(1);
+      }
+    }
   }
 }

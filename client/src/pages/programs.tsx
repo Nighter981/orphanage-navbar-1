@@ -76,7 +76,7 @@ const programs = [
 
 export default function ProgramsPage() {
   return (
-    <div className="min-h-dvh" data-testid="page-programs">
+    <div className="min-h-dvh app-bg" data-testid="page-programs">
       <OrphanageNavbar />
 
       <main className="mx-auto max-w-6xl px-4 py-10" data-testid="main-programs">

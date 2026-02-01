@@ -134,7 +134,7 @@ export default function DonatePage() {
   };
 
   return (
-    <div className="min-h-dvh" data-testid="page-donate">
+    <div className="min-h-dvh app-bg" data-testid="page-donate">
       <OrphanageNavbar />
 
       <main className="mx-auto max-w-6xl px-4 py-10" data-testid="main-donate">

@@ -5,7 +5,7 @@ import storiesImg from "@/assets/images/quick-stories.png";
 
 export default function HomePage() {
   return (
-    <div className="min-h-dvh" data-testid="page-home">
+    <div className="min-h-dvh app-bg" data-testid="page-home">
       <OrphanageNavbar />
 
       <main className="mx-auto max-w-6xl px-4 py-10" data-testid="main-home">
