@@ -76,7 +76,7 @@ export default function OurChildrenPage() {
               Wellbeing, every day
             </h1>
             <p className="max-w-2xl text-base leading-relaxed text-muted-foreground" data-testid="text-children-subtitle">
-              The childrens wellbeing is at the heart of Hope Haven Nigeria. We focus on the basics that matter mostsafe care,
+              The children’s wellbeing is at the heart of Hope Haven Nigeria. We focus on the basics that matter most—safe care,
               healthy routines, learning support, and a warm community where every child can belong.
             </p>
 
