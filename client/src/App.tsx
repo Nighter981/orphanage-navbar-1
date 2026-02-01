@@ -11,6 +11,7 @@ import ContactPage from "@/pages/contact";
 import DonatePage from "@/pages/donate";
 import AboutPage from "@/pages/about";
 import OurChildrenPage from "@/pages/children";
+import AdoptPage from "@/pages/adopt";
 
 function Routes() {
   return (
@@ -19,6 +20,7 @@ function Routes() {
       <Route path="/about" component={AboutPage} />
       <Route path="/programs" component={ProgramsPage} />
       <Route path="/children" component={OurChildrenPage} />
+      <Route path="/adopt" component={AdoptPage} />
       <Route path="/contact" component={ContactPage} />
       <Route path="/donate" component={DonatePage} />
       <Route component={NotFound} />

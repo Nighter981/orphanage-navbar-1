@@ -29,6 +29,7 @@ export default function OrphanageNavbar() {
       { label: "About", href: "/about", icon: Info },
       { label: "Programs", href: "/programs", icon: GraduationCap },
       { label: "Our Children", href: "/children", icon: Users },
+      { label: "Adopt", href: "/adopt", icon: HeartHandshake },
       { label: "Contact", href: "/contact", icon: Phone },
     ],
     [],
