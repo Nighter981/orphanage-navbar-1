@@ -33,7 +33,7 @@ export default function HomePage() {
               </p>
 
               <div className="flex flex-col gap-2 sm:flex-row" data-testid="hero-cta">
-                <a href="#donate" data-testid="link-hero-donate">
+                <a href="/donate" data-testid="link-hero-donate">
                   <button
                     className="inline-flex w-full items-center justify-center rounded-2xl bg-primary px-5 py-3 text-sm font-semibold text-primary-foreground shadow-sm transition hover:opacity-95 sm:w-auto"
                     data-testid="button-hero-donate"

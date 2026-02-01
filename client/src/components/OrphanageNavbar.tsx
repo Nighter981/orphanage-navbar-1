@@ -111,8 +111,8 @@ export default function OrphanageNavbar() {
           </nav>
 
           <div className="flex items-center gap-2">
-            <a
-              href="#donate"
+            <Link
+              href="/donate"
               className="hidden sm:block"
               data-testid="link-donate"
             >
@@ -127,7 +127,7 @@ export default function OrphanageNavbar() {
               >
                 Donate
               </Button>
-            </a>
+            </Link>
 
             <Button
               variant="outline"
@@ -193,7 +193,7 @@ export default function OrphanageNavbar() {
             })}
 
             <div className="mt-2 grid gap-2">
-              <a href="#donate" data-testid="link-mobile-donate">
+              <Link href="/donate" data-testid="link-mobile-donate">
                 <Button
                   className={cn(
                     "w-full rounded-2xl shadow-sm",
@@ -204,7 +204,7 @@ export default function OrphanageNavbar() {
                 >
                   Donate to Support
                 </Button>
-              </a>
+              </Link>
               <a
                 href="#volunteer"
                 className="w-full"
