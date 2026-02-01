@@ -2,8 +2,8 @@ import { HeartHandshake, ShieldCheck, Sparkles } from "lucide-react";
 import OrphanageNavbar from "@/components/OrphanageNavbar";
 import portrait1 from "@/assets/images/about-child-portrait_1.jpg";
 import portrait2 from "@/assets/images/about-child-portrait_2.jpg";
-import learning1 from "@/assets/images/about-learning_1.jpg";
-import reading1 from "@/assets/images/about-reading_1.jpg";
+import learning1 from "@/assets/images/about-learning.jpg";
+import reading1 from "@/assets/images/about-reading.jpg";
 
 export default function AboutPage() {
   return (
