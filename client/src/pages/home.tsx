@@ -1,4 +1,7 @@
 import OrphanageNavbar from "@/components/OrphanageNavbar";
+import sponsorImg from "@/assets/images/quick-sponsor.png";
+import visitImg from "@/assets/images/quick-visit.png";
+import storiesImg from "@/assets/images/quick-stories.png";
 
 export default function HomePage() {
   return (
@@ -96,24 +99,113 @@ export default function HomePage() {
                 <div className="mt-3 grid gap-2" data-testid="grid-quick-actions">
                   <a
                     href="#sponsor"
-                    className="rounded-2xl border border-border bg-background px-4 py-3 text-sm font-medium shadow-sm transition hover:bg-muted/70"
+                    className="group relative overflow-hidden rounded-2xl border border-border bg-background shadow-sm transition hover:shadow-md"
                     data-testid="link-sponsor"
                   >
-                    Sponsor a child
+                    <div className="absolute inset-0" aria-hidden="true">
+                      <img
+                        src={sponsorImg}
+                        alt="Smiling Nigerian child"
+                        className="h-full w-full scale-[1.02] object-cover opacity-[0.38] blur-[0.2px] transition duration-300 group-hover:opacity-[0.55]"
+                        data-testid="img-quick-sponsor"
+                        loading="lazy"
+                      />
+                      <div className="absolute inset-0 bg-gradient-to-r from-background/95 via-background/70 to-background/25" />
+                    </div>
+                    <div className="relative flex items-center justify-between gap-3 px-4 py-3">
+                      <div className="min-w-0">
+                        <div className="text-sm font-semibold" data-testid="text-quick-sponsor-title">
+                          Sponsor a child
+                        </div>
+                        <div
+                          className="mt-0.5 text-xs text-muted-foreground"
+                          data-testid="text-quick-sponsor-subtitle"
+                        >
+                          Monthly support for school & care
+                        </div>
+                      </div>
+                      <span
+                        className="grid h-10 w-10 shrink-0 place-items-center rounded-2xl border border-border bg-background/70"
+                        data-testid="badge-quick-sponsor"
+                        aria-hidden="true"
+                      >
+                        <span className="h-2 w-2 rounded-full bg-primary" />
+                      </span>
+                    </div>
                   </a>
+
                   <a
                     href="#visit"
-                    className="rounded-2xl border border-border bg-background px-4 py-3 text-sm font-medium shadow-sm transition hover:bg-muted/70"
+                    className="group relative overflow-hidden rounded-2xl border border-border bg-background shadow-sm transition hover:shadow-md"
                     data-testid="link-visit"
                   >
-                    Book a visit
+                    <div className="absolute inset-0" aria-hidden="true">
+                      <img
+                        src={visitImg}
+                        alt="Children reading with a caregiver"
+                        className="h-full w-full scale-[1.02] object-cover opacity-[0.38] blur-[0.2px] transition duration-300 group-hover:opacity-[0.55]"
+                        data-testid="img-quick-visit"
+                        loading="lazy"
+                      />
+                      <div className="absolute inset-0 bg-gradient-to-r from-background/95 via-background/70 to-background/25" />
+                    </div>
+                    <div className="relative flex items-center justify-between gap-3 px-4 py-3">
+                      <div className="min-w-0">
+                        <div className="text-sm font-semibold" data-testid="text-quick-visit-title">
+                          Book a visit
+                        </div>
+                        <div
+                          className="mt-0.5 text-xs text-muted-foreground"
+                          data-testid="text-quick-visit-subtitle"
+                        >
+                          Plan a safe, guided visit
+                        </div>
+                      </div>
+                      <span
+                        className="grid h-10 w-10 shrink-0 place-items-center rounded-2xl border border-border bg-background/70"
+                        data-testid="badge-quick-visit"
+                        aria-hidden="true"
+                      >
+                        <span className="h-2 w-2 rounded-full bg-secondary" />
+                      </span>
+                    </div>
                   </a>
+
                   <a
                     href="#stories"
-                    className="rounded-2xl border border-border bg-background px-4 py-3 text-sm font-medium shadow-sm transition hover:bg-muted/70"
+                    className="group relative overflow-hidden rounded-2xl border border-border bg-background shadow-sm transition hover:shadow-md"
                     data-testid="link-stories"
                   >
-                    Read success stories
+                    <div className="absolute inset-0" aria-hidden="true">
+                      <img
+                        src={storiesImg}
+                        alt="Nigerian child writing"
+                        className="h-full w-full scale-[1.02] object-cover opacity-[0.38] blur-[0.2px] transition duration-300 group-hover:opacity-[0.55]"
+                        data-testid="img-quick-stories"
+                        loading="lazy"
+                      />
+                      <div className="absolute inset-0 bg-gradient-to-r from-background/95 via-background/70 to-background/25" />
+                    </div>
+                    <div className="relative flex items-center justify-between gap-3 px-4 py-3">
+                      <div className="min-w-0">
+                        <div className="text-sm font-semibold" data-testid="text-quick-stories-title">
+                          Read success stories
+                        </div>
+                        <div
+                          className="mt-0.5 text-xs text-muted-foreground"
+                          data-testid="text-quick-stories-subtitle"
+                        >
+                          See real impact over time
+                        </div>
+                      </div>
+                      <span
+                        className="grid h-10 w-10 shrink-0 place-items-center rounded-2xl border border-border bg-background/70"
+                        data-testid="badge-quick-stories"
+                        aria-hidden="true"
+                      >
+                        <span className="h-2 w-2 rounded-full bg-primary" />
+                      </span>
+                    </div>
                   </a>
                 </div>
               </div>
