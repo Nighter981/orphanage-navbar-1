@@ -1,6 +1,7 @@
 import { useEffect, useMemo, useState } from "react";
 import { Link, useLocation } from "wouter";
 import {
+  GraduationCap,
   HeartHandshake,
   Home,
   Info,
@@ -26,6 +27,7 @@ export default function OrphanageNavbar() {
     () => [
       { label: "Home", href: "/", icon: Home },
       { label: "About", href: "/about", icon: Info },
+      { label: "Programs", href: "/programs", icon: GraduationCap },
       { label: "Our Children", href: "/children", icon: Users },
       { label: "Contact", href: "/contact", icon: Phone },
     ],
