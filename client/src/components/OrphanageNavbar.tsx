@@ -49,9 +49,14 @@ export default function OrphanageNavbar() {
 
   return (
     <header
-      className="sticky top-0 z-50 border-b border-border/70 bg-background/70 backdrop-blur-xl"
+      className="sticky top-0 z-50 border-b border-border/70 bg-background/60 backdrop-blur-xl"
       data-testid="nav-header"
     >
+      <div
+        className="pointer-events-none absolute inset-0 bg-gradient-to-b from-background/80 via-background/40 to-transparent"
+        aria-hidden="true"
+        data-testid="bg-nav-glow"
+      />
       <div className="mx-auto max-w-6xl px-4">
         <div className="flex h-16 items-center justify-between gap-3">
           <Link
@@ -98,13 +103,34 @@ export default function OrphanageNavbar() {
                   className={cn(
                     "group relative flex items-center gap-2 rounded-full px-3 py-2 text-sm font-medium text-foreground/80 transition",
                     "hover:bg-muted/70 hover:text-foreground",
+                    "hover:shadow-sm",
+                    "focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring/40 focus-visible:ring-offset-2 focus-visible:ring-offset-background",
                     active && "bg-muted text-foreground shadow-sm",
                   )}
                   data-testid={`link-nav-${item.label.toLowerCase().replace(/\s+/g, "-")}`}
                   aria-current={active ? "page" : undefined}
                 >
-                  <Icon className="h-4 w-4 text-foreground/60 group-hover:text-foreground" />
-                  <span>{item.label}</span>
+                  <span
+                    className={cn(
+                      "grid h-7 w-7 place-items-center rounded-full ring-1 ring-border/70 transition",
+                      "bg-background/70",
+                      "group-hover:bg-background group-hover:ring-border",
+                      active && "bg-background ring-border",
+                    )}
+                    data-testid={`badge-nav-icon-${item.label.toLowerCase().replace(/\s+/g, "-")}`}
+                    aria-hidden="true"
+                  >
+                    <Icon className="h-4 w-4 text-foreground/60 group-hover:text-foreground" />
+                  </span>
+                  <span data-testid={`text-nav-label-${item.label.toLowerCase().replace(/\s+/g, "-")}`}>{item.label}</span>
+
+                  {active && (
+                    <span
+                      className="pointer-events-none absolute inset-x-2 -bottom-1 h-0.5 rounded-full bg-gradient-to-r from-transparent via-primary/80 to-transparent"
+                      aria-hidden="true"
+                      data-testid={`indicator-nav-active-${item.label.toLowerCase().replace(/\s+/g, "-")}`}
+                    />
+                  )}
                 </Link>
               );
             })}
@@ -153,6 +179,11 @@ export default function OrphanageNavbar() {
         )}
         data-testid="nav-mobile"
       >
+        <div
+          className="pointer-events-none absolute inset-x-0 top-full h-10 bg-gradient-to-b from-background/40 to-transparent"
+          aria-hidden="true"
+          data-testid="bg-nav-mobile-glow"
+        />
         <div className="mx-auto max-w-6xl px-4 py-3">
           <div className="grid gap-1">
             {navItems.map((item) => {
