@@ -50,3 +50,22 @@ export default defineConfig({
   },
 });
 node_modules
+# Local dev
+.local
+.env.local
+.env.development.local
+
+# Editor files
+.vscode/
+*.code-workspace
+
+# Temp / logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Build / cache
+build/
+coverage/
+.turbo/
